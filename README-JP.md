@@ -1,3 +1,7 @@
+## Language
+
+[🇯🇵 日本語](README-JP.md) | [🇺🇸 English](README-EN.md) | [🇰🇷 한국어](README-KR.md)
+
 ## JP
 DailyNihongoは、韓国人の為に開発したios日本語学習アプリです。
  JLPT　N5からN1までの単語、漢字、文法を段階的に分けて学習して、クイズと毎日学習で復習します。
@@ -7,6 +11,17 @@ DailyNihongoは、韓国人の為に開発したios日本語学習アプリで�
  学習リスト、今日の単語、ロック画面ウィジェットはネットワーク連携せずに動けますし、進行状況と設定はアプリに保存されます。
 
  アプリダウンロード先 : https://apps.apple.com/jp/app/dailynihongo/id6831482489
+
+ 
+---
+| ホーム | 漢字 | 単語
+|:---:|:---:|:---:
+| ![ホーム](images/home.png) | ![漢字](images/kanji.png) | ![単語](images/vocab.png) 
+
+| 文法 | クイズ | 記録 | ロック画面ウィジェット |
+|:---:|:---:|:---:|:---:
+| ![文法](images/grammar.png) | ![クイズ](images/quiz.png) | ![記録](images/record.png) | ![ロック画面ウィジェット](images/rockscreen.png) 
+---
 
 # プロジェクト概要
 
