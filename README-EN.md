@@ -11,16 +11,6 @@ All learning content is bundled with the app as local JSON files. Learning lists
 
 App Download link : https://apps.apple.com/kr/app/dailynihongo/id6831482489
 
----
-| Home | Kanji | Vocab
-|:---:|:---:|:---:
-| ![Home](images/home.png) | ![Home](images/kanji.png) | ![Home](images/vocab.png) 
-
-| Grammar | Quiz | Record | Rockscreen |
-|:---:|:---:|:---:|:---:
-| ![Home](images/grammar.png) | ![Home](images/quiz.png) | ![Home](images/record.png) | ![Home](images/rockscreen.png) 
----
-
 ## Table of Contents
 
 - [Project Overview](#project-overview)
@@ -267,14 +257,6 @@ DailyNihongo/
 │   └── Shared/
 └── DailyNihongoWidget/
 ```
-
-## Getting Started
-
-### Requirements
-
-- Xcode 26.2 or later
-- iOS 18.6 or later
-- iPhone Simulator or physical iPhone
 
 ---
 
